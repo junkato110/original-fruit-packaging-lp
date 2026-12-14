@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>農園オリジナル箱</title>
+<meta name="claude:search" content="さくらんぼ農家向けの農園オリジナル箱サービスのランディングページのモック。共通規格の箱に農園ごとのデザインを載せて手の届く価格で作れる取り組みを紹介し、相談フォームへ誘導する。白地に赤の差し色、縦長スマホ向けの1カラム構成。LP、営業ページ、挨拶代わりの紹介ページ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2b33;--gray:#6b6b75;--line:#d9d9de;--fill:#f4f4f6;--red:#c00000;--red-soft:#fdf3f3;--bg:#ffffff;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e8e8ec;--gray:#a3a3ad;--line:#3a3a42;--fill:#26262c;--red:#e05555;--red-soft:#2d2022;--bg:#1b1b20;--card:#222228}}
+:root[data-theme="dark"]{--ink:#e8e8ec;--gray:#a3a3ad;--line:#3a3a42;--fill:#26262c;--red:#e05555;--red-soft:#2d2022;--bg:#1b1b20;--card:#222228}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+img{max-width:100%;display:block;border-radius:10px}
+h2{font-size:22px;font-weight:900;line-height:1.5}
+.eyebrow{display:inline-block;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;letter-spacing:.08em;padding:3px 12px;margin-bottom:14px}
+.btn{display:block;width:100%;max-width:420px;margin:0 auto;background:var(--red);color:#fff;text-align:center;font-weight:900;font-size:17px;padding:16px 20px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;box-shadow:0 4px 14px rgba(192,0,0,.25)}
+.note{font-size:12px;color:var(--gray)}
+section{padding:52px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<style>
+.top{border-bottom:1px solid var(--line);padding:12px 0;font-size:12.5px;font-weight:700;color:var(--gray);display:flex;justify-content:center;gap:6px}
+.top b{color:var(--ink)}
+</style>
+<div class="top"><b>一般社団法人芋煮会</b>×<b>高橋型精株式会社</b>（山形市）</div>
+
+<!-- ファーストビュー -->
+<style>
+.hero{padding:44px 0 36px;text-align:left}
+.hero h1{font-size:clamp(21px,5.5vw,32px);font-weight:900;line-height:1.6;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .sub{margin:16px 0 6px;font-size:15.5px;font-weight:500}
+.hero .img{margin:22px 0 24px;position:relative}
+.hero .img figcaption{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;background:rgba(0,0,0,.45);padding:2px 8px;border-radius:4px}
+.hero .micro{text-align:center;margin-top:10px}
+</style>
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">さくらんぼ農家の皆さまへ</span>
+  <h1>あなたのさくらんぼ、<br><em>「あなたの農園だけのオリジナル」</em><br>として売りませんか？</h1>
+  <p class="sub">農園オリジナルの箱を、手の届く価格で。<br>山形生まれの取り組みです。</p>
+  <figure class="img"><img src="img/hero2.jpg" alt="農園名入りのオリジナルさくらんぼ箱3種（バラ詰め箱・ギフト箱・窓あき20粒箱）のイメージ"><figcaption>※画像はイメージです（農園名は架空）</figcaption></figure>
+  <a class="btn" href="#contact">まず話を聞いてみる（30分・無料）</a>
+  <p class="micro note">話を聞くだけ・見るだけ、大歓迎です。</p>
+</div></header>
+
+<!-- ① 共感チェック -->
+<style>
+.check{background:var(--fill)}
+.check ul{list-style:none;display:grid;gap:12px;margin-top:22px}
+.check li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px 48px;position:relative;font-weight:500;font-size:15px}
+.check li::before{content:"✓";position:absolute;left:16px;top:12px;color:var(--red);font-weight:900;font-size:18px}
+.check .lead{margin-top:18px;font-weight:700;text-align:center}
+</style>
+<section class="check"><div class="wrap">
+  <h2>こんなこと、ありませんか</h2>
+  <ul>
+    <li>手間ひまかけてつくっても、箱が同じだから店頭で埋もれてしまう</li>
+    <li>都心や百貨店にも売ってみたい。でも、営業する時間もツテもない</li>
+    <li>オリジナルの箱は「高すぎて手が届かない」としてあきらめている</li>
+  </ul>
+  <p class="lead">ひとつでも当てはまったら、このページはきっとお役に立てます。</p>
+</div></section>
+
+<!-- ② ビジュアル -->
+<style>
+.visual figure{margin-top:22px}
+.visual figcaption{font-size:12.5px;color:var(--gray);margin-top:8px;font-weight:700}
+</style>
+<section class="visual"><div class="wrap">
+  <h2>たとえば、こんな箱がつくれます</h2>
+  <figure><img src="img/sample1.jpg" alt="農園名入りのオリジナルデザインを施したさくらんぼのバラ詰め箱のイメージ">
+  <figcaption>いつもの箱が、農園の「顔」に。（フタ全面オリジナル／レベル2の例）</figcaption></figure>
+  <figure><img src="img/sample2.jpg" alt="窓あき加工の高級さくらんぼギフト箱（20粒・個装）のイメージ">
+  <figcaption>大粒を一粒ずつ。百貨店・観光地に効く高級ギフト箱（窓あき加工／レベル3の例）</figcaption></figure>
+  <p class="note" style="margin-top:10px">※画像はいずれもイメージです。農園名はすべて架空です。</p>
+</div></section>
+
+<!-- ③ 仕組み -->
+<style>
+.how .split{display:grid;gap:14px;margin:22px 0 30px}
+.how .box{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.how .box .hd{padding:9px 16px;font-weight:900;font-size:14.5px}
+.how .box.common .hd{background:var(--fill);color:var(--ink)}
+.how .box.orig .hd{background:var(--ink);color:var(--bg)}
+.how .box ul{list-style:none;padding:14px 18px;font-size:14.5px;display:grid;gap:6px}
+.how .box li::before{content:"・"}
+.how .why{display:grid;gap:0;background:var(--fill);border-radius:10px;padding:8px 20px}
+.how .why div{padding:16px 0;border-bottom:1px solid var(--line)}
+.how .why div:last-child{border-bottom:none}
+.how .why .num{font-family:Arial,sans-serif;font-weight:900;font-size:22px;color:var(--red)}
+.how .why h3{font-size:16px;font-weight:900;margin:2px 0 4px}
+.how .why p{font-size:14px;color:var(--gray)}
+</style>
+<section class="how"><div class="wrap">
+  <h2>箱のカタチは共通、<br>デザインはあなたの農園だけ。</h2>
+  <div class="split">
+    <div class="box common"><div class="hd">箱のカタチ ＝ みんなで共通</div>
+      <ul><li>よく流通しているサイズを共通規格に</li><li>箱の型はみんなで共用 → 型代の負担ゼロ</li><li>まとめてつくるから、1軒分でも割高になりにくい</li></ul></div>
+    <div class="box orig"><div class="hd">デザイン ＝ あなたの農園だけ</div>
+      <ul><li>フタ面に、農園の名前と物語を</li><li>写真もフルカラーも自由。追加料金なし</li><li>プロのテンプレート × AI × 人の仕上げ</li></ul></div>
+  </div>
+  <h2 style="font-size:18px">なぜ、手の届く価格でつくれるのか</h2>
+  <div class="why" style="margin-top:14px">
+    <div><span class="num">01</span><h3>型代がかからない</h3><p>箱の型をみんなで共用するので、通常は数万円かかる型代の負担がありません。</p></div>
+    <div><span class="num">02</span><h3>フルカラーでも同じ料金</h3><p>いまの印刷は、色数では値段が変わりません。決め手は枚数。写真入りでも安くできます。</p></div>
+    <div><span class="num">03</span><h3>デザイン外注費をカット</h3><p>プロのテンプレートをもとにAIでつくり、人が仕上げます。たたき台は無料でお見せします。</p></div>
+  </div>
+  <p class="note" style="margin-top:14px">※ 価格は「箱のサイズ × デザインの自由度 × 枚数」で決まります。お見積りは無料・明朗です。</p>
+</div></section>
+
+<!-- ④ 選べるパターン -->
+<style>
+.ptn{background:var(--fill)}
+.ptn .cross{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin-top:22px}
+.ptn .col{display:grid;gap:10px;grid-template-rows:auto 1fr 1fr 1fr}
+.ptn .colhd{text-align:center;font-weight:900;font-size:13.5px;background:var(--ink);color:var(--bg);border-radius:6px;padding:5px 4px}
+.ptn .cell{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 8px;text-align:center;display:grid;align-content:center;gap:3px}
+.ptn .cell b{font-size:14.5px;line-height:1.4}
+.ptn .cell span{font-size:11px;color:var(--gray);line-height:1.5}
+.ptn .cell.rec{border:2px solid var(--red)}
+.ptn .cell.rec .badge{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:10.5px;font-weight:900;padding:1px 10px;border-radius:999px;white-space:nowrap}
+.ptn .times{align-self:center;font-size:32px;font-weight:900;color:var(--red);padding:0 2px}
+.ptn .equals{margin-top:18px;text-align:center;font-weight:900;font-size:16px}
+.ptn .equals em{font-style:normal;color:var(--red);font-size:22px}
+.ptn .osusume{margin-top:16px;text-align:center;font-weight:900;font-size:15.5px}
+.ptn .osusume em{font-style:normal;color:var(--red)}
+</style>
+<section class="ptn"><div class="wrap">
+  <h2>選べるのは、箱3サイズ × デザイン3段階</h2>
+  <p style="margin-top:8px;font-size:14.5px">ご予算と売り先で選ぶだけ。JAの箱との併用もできます。</p>
+  <div class="cross">
+    <div class="col">
+      <p class="colhd">箱のサイズ</p>
+      <div class="cell"><b>500g箱</b><span>バラ詰め・ふだん使い</span></div>
+      <div class="cell"><b>1kg箱</b><span>贈答の定番サイズ</span></div>
+      <div class="cell"><b>高級ギフト箱</b><span>20〜30粒・窓あき</span></div>
+    </div>
+    <div class="times">×</div>
+    <div class="col">
+      <p class="colhd">デザイン</p>
+      <div class="cell"><b>レベル1<br>エントリー</b><span>共通柄＋農園名シール</span></div>
+      <div class="cell rec"><span class="badge">おすすめ</span><b>レベル2<br>スタンダード</b><span>フタ全面オリジナル</span></div>
+      <div class="cell"><b>レベル3<br>プレミアム</b><span>特別加工・個別見積り</span></div>
+    </div>
+  </div>
+  <p class="equals">＝ 組み合わせは <em>9</em> とおり</p>
+  <p class="osusume">迷ったら <em>「1kg箱 × レベル2」</em> から。<br>たたき台のデザインは無料でお見せします。</p>
+</div></section>
+
+<!-- CTA帯② -->
+<style>.ctaband{text-align:center;padding:40px 0}.ctaband p{font-weight:700;margin-bottom:14px}</style>
+<div class="ctaband"><div class="wrap">
+  <p>「うちの農園なら、どんな箱になる？」</p>
+  <a class="btn" href="#contact">デザインのたたき台を無料で見てみる</a>
+</div></div>
+
+<!-- ⑤ 進め方 -->
+<style>
+.flow ol{list-style:none;margin-top:22px;display:grid;gap:0}
+.flow li{position:relative;padding:0 0 26px 56px}
+.flow li::before{content:attr(data-n);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:900;display:grid;place-items:center;font-size:15px}
+.flow li::after{content:"";position:absolute;left:18.5px;top:40px;bottom:4px;width:2px;background:var(--line)}
+.flow li:last-child::after{display:none}
+.flow h3{font-size:16.5px;font-weight:900}
+.flow p{font-size:14px;color:var(--gray)}
+.flow .gyaku{margin-top:10px;background:var(--red-soft);border:1px solid var(--red);border-radius:10px;padding:16px 18px;font-size:14px}
+.flow .gyaku b{color:var(--red)}
+</style>
+<section class="flow"><div class="wrap">
+  <h2>進め方は、かんたんです</h2>
+  <ol>
+    <li data-n="1"><h3>まず、お話を聞かせてください</h3><p>30分ほど・無料。いまの売り方、使っている箱、困りごとを伺います。スマホでOK。</p></li>
+    <li data-n="2"><h3>デザインのたたき台（無料）</h3><p>伺った内容をもとに、数日でデザイン案をお見せします。ここまで費用はかかりません。</p></li>
+    <li data-n="3"><h3>仕様とお見積り</h3><p>箱のサイズ × デザイン × 枚数で、内訳まで明朗にご提示。納得してから進みます。</p></li>
+    <li data-n="4"><h3>製造・お届け</h3><p>ご注文後に製造し、収穫の前に余裕をもってお届けします。</p></li>
+  </ol>
+  <div class="gyaku"><b>さくらんぼの箱は、収穫の2〜3ヶ月前に決めておくのが安心です。</b><br>6月の収穫に間に合わせるなら、<b>年明け〜2月のご相談</b>がベストタイミング。</div>
+</div></section>
+
+<!-- ⑥ FAQ -->
+<style>
+.faq{background:var(--fill)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:12px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:15px 44px 15px 16px;font-weight:700;font-size:14.5px;position:relative}
+.faq summary::before{content:"Q．";color:var(--red);font-weight:900}
+.faq summary::after{content:"＋";position:absolute;right:16px;top:13px;color:var(--gray);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq .a{padding:0 16px 16px;font-size:14px;color:var(--gray)}
+</style>
+<section class="faq"><div class="wrap">
+  <h2>気になりそうなこと、先にお答えします</h2>
+  <details><summary>やっぱり、高いんでしょ？</summary><div class="a">型代ゼロ・共通規格・まとめ印刷で、「デザイン外注だけで10万円」というこれまでの常識を壊す価格を目指しています。お見積りは無料です。</div></details>
+  <details><summary>何枚から頼めるの？</summary><div class="a">1シーズン分・数百枚からご相談いただけます。みんなで仕組みを共有するので、少量でも割高になりにくいのが特徴です。</div></details>
+  <details><summary>デザインのことは全然わからない</summary><div class="a">大丈夫です。いただくのは「農園名・こだわりの一言・写真1〜2枚」だけ。プロの型をもとにたたき台を無料でつくり、見てから決めていただけます。</div></details>
+  <details><summary>JAへの出荷はどうなる？</summary><div class="a">そのままで大丈夫です。JA出荷は続けながら、直販・贈答・ふるさと納税の分だけオリジナル箱にする使い方を想定しています。</div></details>
+  <details><summary>忙しくて時間がない。パソコンも苦手</summary><div class="a">やり取りはスマホ（電話・LINEなど）で完結できます。打ち合わせの目安は30分×2〜3回。繁忙期を避けて進められます。</div></details>
+  <details><summary>箱を変えて、本当に売れるの？</summary><div class="a">箱はゴールではなく入り口です。直販・EC・贈答・高単価店など「どこでどう売るか」まで一緒に考えるのがこの取り組みです。百貨店や高級店は「まず箱を見る」と言われます。</div></details>
+</div></section>
+
+<!-- ⑦ 私たちについて -->
+<style>
+.about .card2{border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:16px}
+.about .card2 h3{font-size:16px;font-weight:900;margin-bottom:6px}
+.about .card2 p{font-size:14px;color:var(--gray)}
+.about .msg{margin-top:22px;border-left:4px solid var(--red);padding:4px 0 4px 16px;font-weight:700;font-size:15.5px}
+</style>
+<section class="about"><div class="wrap">
+  <h2>私たちについて</h2>
+  <div class="card2"><h3>一般社団法人 芋煮会</h3><p>名前は、山形の秋の風物詩「芋煮会」から。農家さんと同じ鍋を囲む仲間でありたい、という思いを込めました。農家さんの側に立ち切るために、一般社団法人として運営しています。山形出身のメンバーが立ち上げました。</p></div>
+  <div class="card2"><h3>高橋型精株式会社（山形市）</h3><p>パッケージの「抜型（箱の型）」ひとすじの精密加工メーカー。県内外の印刷・パッケージ会社の箱づくりを、長年裏方として支えてきました。窓あき・特殊形状など、紙を自在にかたちにする設計力が強みです。</p></div>
+  <p class="msg">いいさくらんぼをつくる人が、ちゃんと報われてほしい。<br>出発点は、それだけです。</p>
+</div></section>
+
+<!-- ⑧ パイロット募集 -->
+<style>
+.pilot{background:var(--red-soft);text-align:center}
+.pilot .frame{border:2px solid var(--red);border-radius:12px;padding:26px 20px;background:var(--card)}
+.pilot h2 em{font-style:normal;color:var(--red)}
+.pilot p{font-size:14.5px;margin-top:10px}
+</style>
+<section class="pilot"><div class="wrap"><div class="frame">
+  <h2>最初の数軒は、<br><em style="white-space:nowrap">「一緒につくる」農園</em>を募集します</h2>
+  <p>パイロット農園として、<b>特別条件</b>でご一緒します。<br>率直なご意見をいただきながら、農家さんにとって本当に使いやすい仕組みに育てていきたいからです。</p>
+</div></div></section>
+
+<!-- ⑨ 最終CTA・フォーム -->
+<style>
+.contact .form{border:1px solid var(--line);border-radius:12px;padding:24px 20px;margin-top:20px;background:var(--card)}
+.contact label{display:block;font-weight:700;font-size:14px;margin:16px 0 6px}
+.contact input,.contact select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:8px;font-size:16px;font-family:inherit;background:var(--bg);color:var(--ink)}
+.contact .line{display:block;width:100%;max-width:420px;margin:14px auto 0;background:#06c755;color:#fff;text-align:center;font-weight:900;font-size:15px;padding:14px;border-radius:999px;text-decoration:none}
+.contact .or{text-align:center;color:var(--gray);font-size:13px;margin-top:14px}
+.contact .thanks{display:none;text-align:center;padding:30px 10px;font-weight:700}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <h2>まずは、話を聞かせてください</h2>
+  <p style="margin-top:8px;font-size:14.5px">30分・無料。売り込みはしません。「話を聞くだけ」「箱を見るだけ」も歓迎です。</p>
+  <div class="form">
+    <form id="mockForm">
+      <label>お名前（ニックネームでもOK）</label>
+      <input type="text" placeholder="例：佐藤" required>
+      <label>都道府県</label>
+      <input type="text" placeholder="例：山形県" required>
+      <label>連絡のつきやすい方法</label>
+      <select><option>LINE</option><option>電話</option><option>メール</option></select>
+      <div style="margin-top:22px"><button class="btn" type="submit">話を聞いてみる（無料）</button></div>
+      <p class="note" style="text-align:center;margin-top:10px">※ モックのため、送信はされません。</p>
+    </form>
+    <div class="thanks" id="thanks">ありがとうございます！<br>追ってご連絡します（モック表示です）。</div>
+    <p class="or">または</p>
+    <a class="line" href="#contact">LINEで気軽に聞いてみる（準備中）</a>
+  </div>
+</div></section>
+
+<!-- フッター -->
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0 110px;text-align:center;font-size:12px;color:var(--gray)}
+.fixedcta{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:50}
+.fixedcta .btn{max-width:560px;padding:13px;font-size:15.5px}
+</style>
+<footer><div class="wrap">
+  一般社団法人芋煮会 × 高橋型精株式会社（山形県山形市）<br>
+  © Imonikai. ｜ 本ページはデザインモックです。
+</div></footer>
+<div class="fixedcta"><a class="btn" href="#contact">まず話を聞いてみる（30分・無料）</a></div>
+
+<script>
+document.getElementById('mockForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  this.style.display='none';
+  document.getElementById('thanks').style.display='block';
+});
+document.querySelectorAll('a[href="#contact"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    if(this.classList.contains('line'))e.preventDefault();
+  });
+});
+</script>
+</body>
+</html>
